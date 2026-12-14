@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Cart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        🛍️ ShopEase
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html">Orders</a>
+        <a href="cart.html">🛒 Cart</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= CART PAGE ================= -->
+
+<section class="section cart-section">
+
+    <div class="section-header">
+
+        <h2>My Cart</h2>
+
+        <span id="cartItemCount">
+            0 Items
+        </span>
+
+    </div>
+
+
+    <div class="cart-layout">
+
+
+        <!-- ================= CART ITEMS ================= -->
+
+        <div class="cart-items-container">
+
+            <div id="cartItems">
+
+                <div class="empty-cart">
+
+                    <h3>Your cart is empty</h3>
+
+                    <p>
+                        Add some products to your cart.
+                    </p>
+
+                    <button
+                            onclick="goToProducts()"
+                            class="shop-button">
+
+                        Continue Shopping
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= CART SUMMARY ================= -->
+
+        <div class="cart-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+
+                <span>
+                    Items
+                </span>
+
+                <span id="summaryItems">
+                    0
+                </span>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <span>
+                    ₹<span id="subtotal">0.00</span>
+                </span>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>
+                    Delivery
+                </span>
+
+                <span id="delivery">
+                    ₹0.00
+                </span>
+
+            </div>
+
+
+            <hr>
+
+
+            <div class="summary-total">
+
+                <span>
+                    Total Amount
+                </span>
+
+                <span>
+                    ₹<span id="totalAmount">0.00</span>
+                </span>
+
+            </div>
+
+
+            <button
+                    id="placeOrderButton"
+                    class="checkout-button"
+                    onclick="placeOrder()">
+
+                Place Order
+
+            </button>
+
+
+            <button
+                    class="clear-cart-button"
+                    onclick="clearCart()">
+
+                Clear Cart
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>🛍️ ShopEase</h3>
+
+    <p>
+        Your trusted online shopping platform.
+    </p>
+
+    <p>
+        © 2026 ShopEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="js/api.js"></script>
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>

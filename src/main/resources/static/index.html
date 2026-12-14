@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - E-Commerce</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        🛍️ ShopEase
+    </div>
+
+    <div class="search-box">
+        <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+        >
+        <button onclick="searchProducts()">Search</button>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="customer-orders.html">My Orders</a>
+        <a href="cart.html">🛒 Cart</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p>Welcome to ShopEase</p>
+
+        <h1>
+            Find the best products at
+            <span>the best prices</span>
+        </h1>
+
+        <p>
+            Shop from a wide range of products
+            across different categories.
+        </p>
+
+        <button onclick="goToProducts()">
+            Shop Now
+        </button>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+                src="images/electronics/laptop.jpg"
+                alt="Laptop"
+        >
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="section">
+
+    <div class="section-header">
+        <h2>Categories</h2>
+        <a href="products.html">View All</a>
+    </div>
+
+    <div class="category-container">
+
+        <!-- Electronics -->
+
+        <div class="category-card"
+             onclick="openCategory('electronics')">
+
+            <img
+                    src="images/electronics/laptop.jpg"
+                    alt="Electronics"
+            >
+
+            <h3>Electronics</h3>
+
+            <p>5 Products</p>
+
+        </div>
+
+
+        <!-- Clothing -->
+
+        <div class="category-card"
+             onclick="openCategory('clothing')">
+
+            <img
+                    src="images/clothing/tshirt.jpg"
+                    alt="Clothing"
+            >
+
+            <h3>Clothing</h3>
+
+            <p>5 Products</p>
+
+        </div>
+
+
+        <!-- Books -->
+
+        <div class="category-card"
+             onclick="openCategory('books')">
+
+            <img
+                    src="images/books/book1.jpg"
+                    alt="Books"
+            >
+
+            <h3>Books</h3>
+
+            <p>5 Products</p>
+
+        </div>
+
+
+        <!-- Home Appliances -->
+
+        <div class="category-card"
+             onclick="openCategory('home-appliances')">
+
+            <img
+                    src="images/home-appliances/refrigerator.jpg"
+                    alt="Home Appliances"
+            >
+
+            <h3>Home Appliances</h3>
+
+            <p>5 Products</p>
+
+        </div>
+
+
+        <!-- Accessories -->
+
+        <div class="category-card"
+             onclick="openCategory('accessories')">
+
+            <img
+                    src="images/accessories/headphones.jpg"
+                    alt="Accessories"
+            >
+
+            <h3>Accessories</h3>
+
+            <p>5 Products</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="section">
+
+    <div class="section-header">
+
+        <h2>Featured Products</h2>
+
+        <a href="products.html">
+            View All
+        </a>
+
+    </div>
+
+
+    <div class="product-container">
+
+
+        <!-- Laptop -->
+
+        <div class="product-card">
+
+            <img
+                    src="images/electronics/laptop.jpg"
+                    alt="Laptop"
+            >
+
+            <h3>Dell Inspiron 15</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹55,990
+            </h3>
+
+            <button onclick="addToCart(1)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- Headphones -->
+
+        <div class="product-card">
+
+            <img
+                    src="images/electronics/headphones.jpg"
+                    alt="Headphones"
+            >
+
+            <h3>Boat Rockerz 450</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹1,499
+            </h3>
+
+            <button onclick="addToCart(2)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- Monitor -->
+
+        <div class="product-card">
+
+            <img
+                    src="images/electronics/monitor.jpg"
+                    alt="Monitor"
+            >
+
+            <h3>Samsung 24 Inch Monitor</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹10,999
+            </h3>
+
+            <button onclick="addToCart(3)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- Book -->
+
+        <div class="product-card">
+
+            <img
+                    src="images/books/book1.jpg"
+                    alt="Book"
+            >
+
+            <h3>Harry Potter Book</h3>
+
+            <p class="product-category">
+                Books
+            </p>
+
+            <h3 class="price">
+                ₹399
+            </h3>
+
+            <button onclick="addToCart(4)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>🛍️ ShopEase</h3>
+
+    <p>
+        Your trusted online shopping platform.
+    </p>
+
+    <p>
+        © 2026 ShopEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="js/products.js"></script>
+
+</body>
+</html>

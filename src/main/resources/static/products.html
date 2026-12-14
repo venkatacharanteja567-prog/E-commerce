@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        🛍️ ShopEase
+    </div>
+
+    <div class="search-box">
+
+        <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+                onkeyup="filterProducts()"
+        >
+
+        <button onclick="filterProducts()">
+            Search
+        </button>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="products.html">Products</a>
+
+        <a href="orders.html">Orders</a>
+
+        <a href="cart.html">
+            🛒 Cart
+        </a>
+
+        <a href="login.html">
+            Login
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="section">
+
+    <div class="section-header">
+
+        <h2>All Products</h2>
+
+        <span id="productCount">
+            25 Products
+        </span>
+
+    </div>
+
+
+    <!-- ================= CATEGORY FILTER ================= -->
+
+    <div class="category-filter">
+
+        <button
+                class="filter-btn active"
+                onclick="filterCategory('all', this)">
+            All
+        </button>
+
+        <button
+                class="filter-btn"
+                onclick="filterCategory('electronics', this)">
+            Electronics
+        </button>
+
+        <button
+                class="filter-btn"
+                onclick="filterCategory('clothing', this)">
+            Clothing
+        </button>
+
+        <button
+                class="filter-btn"
+                onclick="filterCategory('books', this)">
+            Books
+        </button>
+
+        <button
+                class="filter-btn"
+                onclick="filterCategory('home-appliances', this)">
+            Home Appliances
+        </button>
+
+        <button
+                class="filter-btn"
+                onclick="filterCategory('accessories', this)">
+            Accessories
+        </button>
+
+    </div>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <div class="product-container" id="productContainer">
+
+
+        <!-- ==================================================
+             ELECTRONICS
+        =================================================== -->
+
+
+        <!-- 1 -->
+
+        <div class="product-card"
+             data-category="electronics"
+             data-name="Laptop">
+
+            <img
+                    src="images/electronics/laptop.jpg"
+                    alt="Laptop"
+            >
+
+            <h3>Dell Inspiron 15</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹55,990
+            </h3>
+
+            <button onclick="addToCart(1)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="product-card"
+             data-category="electronics"
+             data-name="Headphones">
+
+            <img
+                    src="images/electronics/headphones.jpg"
+                    alt="Headphones"
+            >
+
+            <h3>Boat Rockerz 450</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹1,499
+            </h3>
+
+            <button onclick="addToCart(2)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="product-card"
+             data-category="electronics"
+             data-name="Keyboard">
+
+            <img
+                    src="images/electronics/keyboard.jpg"
+                    alt="Keyboard"
+            >
+
+            <h3>Wireless Keyboard</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹1,299
+            </h3>
+
+            <button onclick="addToCart(3)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="product-card"
+             data-category="electronics"
+             data-name="Monitor">
+
+            <img
+                    src="images/electronics/monitor.jpg"
+                    alt="Monitor"
+            >
+
+            <h3>Samsung 24 Inch Monitor</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹10,999
+            </h3>
+
+            <button onclick="addToCart(4)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 5 -->
+
+        <div class="product-card"
+             data-category="electronics"
+             data-name="Smartphone">
+
+            <img
+                    src="images/electronics/smartphone.jpg"
+                    alt="Smartphone"
+            >
+
+            <h3>Samsung Galaxy Smartphone</h3>
+
+            <p class="product-category">
+                Electronics
+            </p>
+
+            <h3 class="price">
+                ₹24,999
+            </h3>
+
+            <button onclick="addToCart(5)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+
+        <!-- ==================================================
+             CLOTHING
+        =================================================== -->
+
+
+        <!-- 6 -->
+
+        <div class="product-card"
+             data-category="clothing"
+             data-name="Hoodie">
+
+            <img
+                    src="images/clothing/hoodie.jpg"
+                    alt="Hoodie"
+            >
+
+            <h3>Premium Hoodie</h3>
+
+            <p class="product-category">
+                Clothing
+            </p>
+
+            <h3 class="price">
+                ₹1,499
+            </h3>
+
+            <button onclick="addToCart(6)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 7 -->
+
+        <div class="product-card"
+             data-category="clothing"
+             data-name="Jacket">
+
+            <img
+                    src="images/clothing/jacket.jpg"
+                    alt="Jacket"
+            >
+
+            <h3>Winter Jacket</h3>
+
+            <p class="product-category">
+                Clothing
+            </p>
+
+            <h3 class="price">
+                ₹2,499
+            </h3>
+
+            <button onclick="addToCart(7)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 8 -->
+
+        <div class="product-card"
+             data-category="clothing"
+             data-name="Jeans">
+
+            <img
+                    src="images/clothing/jeans.jpg"
+                    alt="Jeans"
+            >
+
+            <h3>Classic Blue Jeans</h3>
+
+            <p class="product-category">
+                Clothing
+            </p>
+
+            <h3 class="price">
+                ₹1,799
+            </h3>
+
+            <button onclick="addToCart(8)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 9 -->
+
+        <div class="product-card"
+             data-category="clothing"
+             data-name="Shoes">
+
+            <img
+                    src="images/clothing/shoes.jpg"
+                    alt="Shoes"
+            >
+
+            <h3>Running Shoes</h3>
+
+            <p class="product-category">
+                Clothing
+            </p>
+
+            <h3 class="price">
+                ₹2,999
+            </h3>
+
+            <button onclick="addToCart(9)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 10 -->
+
+        <div class="product-card"
+             data-category="clothing"
+             data-name="T Shirt">
+
+            <img
+                    src="images/clothing/tshirt.jpg"
+                    alt="T Shirt"
+            >
+
+            <h3>Premium Cotton T-Shirt</h3>
+
+            <p class="product-category">
+                Clothing
+            </p>
+
+            <h3 class="price">
+                ₹799
+            </h3>
+
+            <button onclick="addToCart(10)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+
+        <!-- ==================================================
+             BOOKS
+        =================================================== -->
+
+
+        <!-- 11 -->
+
+        <div class="product-card"
+             data-category="books"
+             data-name="Book 1">
+
+            <img
+                    src="images/books/book1.jpg"
+                    alt="Book 1"
+            >
+
+            <h3>Harry Potter Book</h3>
+
+            <p class="product-category">
+                Books
+            </p>
+
+            <h3 class="price">
+                ₹399
+            </h3>
+
+            <button onclick="addToCart(11)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 12 -->
+
+        <div class="product-card"
+             data-category="books"
+             data-name="Book 2">
+
+            <img
+                    src="images/books/book2.jpg"
+                    alt="Book 2"
+            >
+
+            <h3>Java Programming Book</h3>
+
+            <p class="product-category">
+                Books
+            </p>
+
+            <h3 class="price">
+                ₹599
+            </h3>
+
+            <button onclick="addToCart(12)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 13 -->
+
+        <div class="product-card"
+             data-category="books"
+             data-name="Book 3">
+
+            <img
+                    src="images/books/book3.jpg"
+                    alt="Book 3"
+            >
+
+            <h3>Spring Boot Guide</h3>
+
+            <p class="product-category">
+                Books
+            </p>
+
+            <h3 class="price">
+                ₹699
+            </h3>
+
+            <button onclick="addToCart(13)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 14 -->
+
+        <div class="product-card"
+             data-category="books"
+             data-name="Book 4">
+
+            <img
+                    src="images/books/book4.jpg"
+                    alt="Book 4"
+            >
+
+            <h3>Web Development Book</h3>
+
+            <p class="product-category">
+                Books
+            </p>
+
+            <h3 class="price">
+                ₹499
+            </h3>
+
+            <button onclick="addToCart(14)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 15 -->
+
+        <div class="product-card"
+             data-category="books"
+             data-name="Book 5">
+
+            <img
+                    src="images/books/book5.jpg"
+                    alt="Book 5"
+            >
+
+            <h3>Programming Fundamentals</h3>
+
+            <p class="product-category">
+                Books
+            </p>
+
+            <h3 class="price">
+                ₹449
+            </h3>
+
+            <button onclick="addToCart(15)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+
+        <!-- ==================================================
+             HOME APPLIANCES
+        =================================================== -->
+
+
+        <!-- 16 -->
+
+        <div class="product-card"
+             data-category="home-appliances"
+             data-name="Air Conditioner">
+
+            <img
+                    src="images/home-appliances/air-conditioner.jpg"
+                    alt="Air Conditioner"
+            >
+
+            <h3>Split Air Conditioner</h3>
+
+            <p class="product-category">
+                Home Appliances
+            </p>
+
+            <h3 class="price">
+                ₹35,999
+            </h3>
+
+            <button onclick="addToCart(16)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 17 -->
+
+        <div class="product-card"
+             data-category="home-appliances"
+             data-name="Microwave">
+
+            <img
+                    src="images/home-appliances/microwave.jpg"
+                    alt="Microwave"
+            >
+
+            <h3>Digital Microwave Oven</h3>
+
+            <p class="product-category">
+                Home Appliances
+            </p>
+
+            <h3 class="price">
+                ₹8,999
+            </h3>
+
+            <button onclick="addToCart(17)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 18 -->
+
+        <div class="product-card"
+             data-category="home-appliances"
+             data-name="Mixer">
+
+            <img
+                    src="images/home-appliances/mixer.jpg"
+                    alt="Mixer"
+            >
+
+            <h3>Kitchen Mixer Grinder</h3>
+
+            <p class="product-category">
+                Home Appliances
+            </p>
+
+            <h3 class="price">
+                ₹3,499
+            </h3>
+
+            <button onclick="addToCart(18)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 19 -->
+
+        <div class="product-card"
+             data-category="home-appliances"
+             data-name="Refrigerator">
+
+            <img
+                    src="images/home-appliances/refrigerator.jpg"
+                    alt="Refrigerator"
+            >
+
+            <h3>Double Door Refrigerator</h3>
+
+            <p class="product-category">
+                Home Appliances
+            </p>
+
+            <h3 class="price">
+                ₹32,999
+            </h3>
+
+            <button onclick="addToCart(19)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 20 -->
+
+        <div class="product-card"
+             data-category="home-appliances"
+             data-name="Washing Machine">
+
+            <img
+                    src="images/home-appliances/washing-machine.jpg"
+                    alt="Washing Machine"
+            >
+
+            <h3>Automatic Washing Machine</h3>
+
+            <p class="product-category">
+                Home Appliances
+            </p>
+
+            <h3 class="price">
+                ₹21,999
+            </h3>
+
+            <button onclick="addToCart(20)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+
+        <!-- ==================================================
+             ACCESSORIES
+        =================================================== -->
+
+
+        <!-- 21 -->
+
+        <div class="product-card"
+             data-category="accessories"
+             data-name="Bag">
+
+            <img
+                    src="images/accessories/bag.jpg"
+                    alt="Bag"
+            >
+
+            <h3>Travel Backpack</h3>
+
+            <p class="product-category">
+                Accessories
+            </p>
+
+            <h3 class="price">
+                ₹1,299
+            </h3>
+
+            <button onclick="addToCart(21)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 22 -->
+
+        <div class="product-card"
+             data-category="accessories"
+             data-name="Headphones">
+
+            <img
+                    src="images/accessories/headphones.jpg"
+                    alt="Headphones"
+            >
+
+            <h3>Wireless Headphones</h3>
+
+            <p class="product-category">
+                Accessories
+            </p>
+
+            <h3 class="price">
+                ₹1,499
+            </h3>
+
+            <button onclick="addToCart(22)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 23 -->
+
+        <div class="product-card"
+             data-category="accessories"
+             data-name="Sunglasses">
+
+            <img
+                    src="images/accessories/sunglasses.jpg"
+                    alt="Sunglasses"
+            >
+
+            <h3>Classic Sunglasses</h3>
+
+            <p class="product-category">
+                Accessories
+            </p>
+
+            <h3 class="price">
+                ₹899
+            </h3>
+
+            <button onclick="addToCart(23)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 24 -->
+
+        <div class="product-card"
+             data-category="accessories"
+             data-name="Wallet">
+
+            <img
+                    src="images/accessories/wallet.jpg"
+                    alt="Wallet"
+            >
+
+            <h3>Leather Wallet</h3>
+
+            <p class="product-category">
+                Accessories
+            </p>
+
+            <h3 class="price">
+                ₹699
+            </h3>
+
+            <button onclick="addToCart(24)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+
+        <!-- 25 -->
+
+        <div class="product-card"
+             data-category="accessories"
+             data-name="Watch">
+
+            <img
+                    src="images/accessories/watch.jpg"
+                    alt="Watch"
+            >
+
+            <h3>Smart Watch</h3>
+
+            <p class="product-category">
+                Accessories
+            </p>
+
+            <h3 class="price">
+                ₹2,999
+            </h3>
+
+            <button onclick="addToCart(25)">
+                🛒 Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>🛍️ ShopEase</h3>
+
+    <p>
+        Your trusted online shopping platform.
+    </p>
+
+    <p>
+        © 2026 ShopEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="js/products.js"></script>
+
+</body>
+
+</html>
