@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main>header>nav{
+    height: 10vh;
+    width: 100vw;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 0px 60px 0px 60px;
+}
+main>header>nav section:first-child{
+   flex-basis: 60vw;
+}
+main>header>nav section:last-child{
+    flex-basis: 40vw;
+}
+main>header>nav section{
+display: flex;
+gap: 40px;
+align-items: center;
+}
+main>header>nav>section>article>a{
+    color: whitesmoke;
+    font-weight: 900;
+    text-decoration: none;
+}
+main>header>nav>section>article{
+    padding: 10px;
+}
+main>header>nav>section>article:hover{
+background-color: rgba(182, 80, 80, 0.759);
+color: aqua;
+border-radius: 10px;
+}
